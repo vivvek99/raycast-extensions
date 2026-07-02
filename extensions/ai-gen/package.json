@@ -73,11 +73,11 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.43.2",
-    "axios": "^0.26.1",
-    "form-data": "^4.0.0",
+    "axios": "^1.18.1",
+    "form-data": "^4.0.6",
     "gpt3-tokenizer": "^1.1.3",
     "image-size": "^1.0.2",
-    "openai": "^3.1.0",
+    "openai": "^6.45.0",
     "tempy": "^3.0.0"
   },
   "devDependencies": {
@@ -85,7 +85,7 @@
     "@types/react": "18.0.9",
     "@typescript-eslint/eslint-plugin": "^5.0.0",
     "@typescript-eslint/parser": "^5.0.0",
-    "eslint": "^7.32.0",
+    "eslint": "^10.6.0",
     "eslint-config-prettier": "^8.3.0",
     "prettier": "^2.5.1",
     "typescript": "^4.4.3"
