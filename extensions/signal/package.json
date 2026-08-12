@@ -30,7 +30,7 @@
   "dependencies": {
     "@raycast/api": "^1.31.0",
     "fromnow": "^3.0.1",
-    "nanoid": "^3.3.1",
+    "nanoid": "^3.3.17",
     "osascript-tag": "^0.1.2",
     "phone": "^3.1.10"
   },
@@ -39,7 +39,7 @@
     "@types/react": "^17.0.28",
     "@typescript-eslint/eslint-plugin": "^5.0.0",
     "@typescript-eslint/parser": "^5.0.0",
-    "eslint": "^7.32.0",
+    "eslint": "^10.8.1",
     "eslint-config-prettier": "^8.3.0",
     "prettier": "^3.5.3",
     "typescript": "^4.4.3"
