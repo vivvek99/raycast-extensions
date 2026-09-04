@@ -96,7 +96,7 @@
     "@putdotio/api-client": "^8.49.0",
     "@putdotio/utilities": "^1.17.0",
     "@raycast/api": "^1.83.1",
-    "@raycast/utils": "^1.17.0"
+    "@raycast/utils": "^2.3.1"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^1.0.11",
